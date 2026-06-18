@@ -1,0 +1,116 @@
+body {
+  min-height: 100vh;
+  background-color: hsl(185, 75%, 39%); 
+  
+  background-image: 
+    url('./images/bg-pattern-top.svg'), 
+    url('./images/bg-pattern-bottom.svg');
+  
+  background-repeat: no-repeat, no-repeat;
+  
+  background-position: 
+    right 52vw bottom 35vh, 
+    left 48vw top 52vh;
+    
+  display: flex; 
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Kumbh Sans", sans-serif;
+}
+
+footer{
+    margin-top: 50px;
+}
+
+img{
+    border-radius: 50%;
+}
+
+.img-container{
+    height: 50px;
+    background-color: white;
+    height: 105px;
+    width: 105px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -15%;
+
+}
+
+.profile-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-container{
+    background: white;
+    border-radius: 10px;
+    width: 390px;
+    height: 390px;
+}
+
+ p{
+    margin-top: -10px;
+    padding-bottom: 10px;
+    color: hsl(227, 10%, 46%);
+
+}
+
+h3, h2{
+    color: hsl(229, 23%, 23%);
+}
+
+span{
+    padding-left: 3px;
+    color: hsl(227, 10%, 46%);
+}
+
+
+
+.top-blue{
+    height: 35%;
+    background-image: url(./images/bg-pattern-card.svg);
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+
+.bottom-white{
+    height: 65%;
+    text-align: center;
+}
+
+.name-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stats{
+    display: flex;
+    justify-content: space-evenly;
+    border-top: solid 1px rgb(194, 193, 193);
+    padding-top: 6px;
+    text-align: center;
+}
+
+
+
+
+
+/* ======================MOBILE RESPONSIVENESS =============== */
+@media (max-width: 400px) {
+  body {
+    background-size: 800px; 
+  }
+
+  .card-container {
+    max-width: 320px; 
+
+  }
+}
